@@ -291,6 +291,9 @@ The ADC value, darkness percentage, and streetlight status are also transmitted 
 - Energy-efficient outdoor lighting
 
 ---
+## Output
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/7c53a691-9927-496d-b0d6-0106dc37da79" />
+
 
 ## Result
 
